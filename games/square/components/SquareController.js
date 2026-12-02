@@ -16,5 +16,12 @@ class SquareController extends Component{
 
     if(Input.keysDown.includes("KeyS"))
       this.transform.position.y += Time.deltaTime * this.speed //this.position.y + 1
+
+    Camera.main.transform.position = Mathf.lerpVector(Camera.main.transform.position, this.transform.position, .1)
+    
+  }
+
+  onCollisionStay(){
+    SceneManager.nextScene = ClosingScene
   }
 }

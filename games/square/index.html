@@ -30,6 +30,7 @@
     <script src="../../engine/SceneManager.js"></script>
     <script src="../../engine/Collisions.js"></script>
     <script src="../../engine/RectGameObject.js"></script>
+    <script src="../../engine/Mathf.js"></script>
 
     <!-- <p>Engine Components</p> -->
     <script src="../../engine/components/Transform.js"></script>
@@ -42,6 +43,8 @@
     <script src="../../engine/components/RectTransform.js"></script>
 
     <!-- Game-Specific Components -->
+    <script src="components/ClosingSceneController.js"></script>
+    <script src="components/OpeningSceneController.js"></script>
     <script src="./components/SquareController.js"></script>
 
     <!-- Game-specific Game Objects -->
@@ -50,6 +53,8 @@
     <script src="./gameObjects/UIButton.js"></script>
 
     <!-- Game-specific Scenes -->
+    <script src="scenes/ClosingScene.js"></script>
+    <script src="scenes/OpeningScene.js"></script>
     <script src="./scenes/MainScene.js"></script>
 
     <script src="./Assets.js"></script>
@@ -61,7 +66,7 @@
     <script>
         //Start the game engine
         //Every game we make will need to call this function.
-        Engine.start(MainScene, Settings)
+        Engine.start(OpeningScene, Settings)
 
     </script>
 </body>

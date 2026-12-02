@@ -14,11 +14,11 @@ class FistController extends Component{
         if((Input.buttonsDown.includes(0) || this.punchOccurred == true) && this.timeSinceLastPunch > 100){
             this.punchTime += Time.deltaTime * 60
             if(this.punchTime < Time.deltaTime*60*20){
-                this.transform.position.x += 4
+                this.transform.position.x += 300 * Time.deltaTime
                 this.punchOccurred = true
             }
             else if(this.punchOccurred && this.punchTime < Time.deltaTime*60*39){
-                this.transform.position.x -= 4
+                this.transform.position.x -= 300 * Time.deltaTime
             }
             else{
                 this.punchTime = 0

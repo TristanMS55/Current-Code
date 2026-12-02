@@ -12,4 +12,6 @@ class Globals{
     static punchSpeed = 20
 
     static healthStat = 0
+
+    static gameEnded = false
 }

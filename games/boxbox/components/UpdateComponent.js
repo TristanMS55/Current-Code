@@ -23,10 +23,12 @@ class UpdateComponent extends Component{
         // console.log(LevelController.podiumOverlaps)
         // Camera.main.transform.position = this.transform.position.clone()
 
-        // if (this.gameObject.getComponent(Health).health <= 0)
-        //     this.gameObject.destroy()
-        //     let fist = GameObject.find("Fist")
-        //     fist.broadcastMessage("gameEnded")
+        if (this.gameObject.getComponent(Health).health <= 0){
+            this.gameObject.destroy()
+            let fist = GameObject.find("Fist")
+            fist.broadcastMessage("gameEnded")
+            Time.gameEnded = true
+        }
 
     }
 

@@ -4,5 +4,4 @@ class RectTransform extends Transform{
     offsetUpperLeft = new Vector2(0, 0)
     offsetLowerRight = new Vector2(0, 0)
     useLetterBoxing = false
-    
 }
