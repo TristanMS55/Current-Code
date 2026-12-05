@@ -30,6 +30,7 @@
         <script src="../../engine/Time.js"></script>
         <script src="../../engine/SceneManager.js"></script>
         <script src="../../engine/Collisions.js"></script>
+        <script src="../../engine/RectGameObject.js"></script>
 
         <!-- <p>Engine Components</p> -->
         <script src="../../engine/components/Transform.js"></script>
@@ -38,6 +39,8 @@
         <script src="../../engine/components/MultiLineTextLabel.js"></script>
         <script src="../../engine/components/Camera.js"></script>
         <script src="../../engine/components/Collider.js"></script>
+        <script src="../../engine/components/RectTransform.js"></script>
+        <script src="../../engine/components/BehaviorTree.js"></script>
         
         <!-- <p>Game Components</p> -->
         <script src="./components/EnemyController.js"></script>
@@ -47,6 +50,7 @@
         <script src="./components/PointsController.js"></script>
         <script src="./components/UpdateComponent.js"></script>
         <script src="./components/SceneTimerController.js"></script>
+        <script src="./components/EnemyLaserController.js"></script>
 
         <!-- <p>Game Objects</p> -->
         <script src="./gameObjects/EnemyGameObject.js"></script>
@@ -55,6 +59,7 @@
         <script src="./gameObjects/PlayerGameObject.js"></script>
         <script src="./gameObjects/PointsGameObject.js"></script>
         <script src="./gameObjects/HelperGameObject.js"></script>
+        <script src="./gameObjects/EnemyLaserGameObject.js"></script>
 
         <!-- <p>Scenes</p> -->
         <script src="./scenes/Level01.js"></script>
@@ -104,5 +109,6 @@
             console.assert(!Collisions.isCollisionPolygonPolygon(gameObject, two))
 
         </script>
+    <script src="components/BehaviorTree.js"></script>
     </body>
 </html>
