@@ -16,5 +16,7 @@ class GenericLevel extends Scene{
         fistGameObject.transform.setParent(mainGameObject.transform)
         fistGameObject.transform.scale = new Vector2(1, 2)
         fistGameObject.transform.rotation = (3*Math.PI/2)
+
+        this.instantiate(new PlayerHealthbar(), new Vector2(window.innerWidth/2, 40))
     }
 }
