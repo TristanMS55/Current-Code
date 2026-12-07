@@ -5,7 +5,7 @@ class ChoiceLevel extends Scene{
         this.instantiate(new LevelControllerGameObject())
         
         let instructionText = new GameObject('InstructionText', [], "UI")
-        instructionText.addComponent(new TextLabel(), {fillStyle: "black", text: "Choose an Upgrade", font: "30px Times"})
+        instructionText.addComponent(new TextLabel(), {fillStyle: "black", text: "Choose an Upgrade", font: "30px Times", textAlign: "center", textBaseline: "middle"})
         this.instantiate(instructionText, new Vector2(window.innerWidth/2, window.innerHeight-40))
 
         this.instantiate(new PodiumObject(), new Vector2(100, 150))
