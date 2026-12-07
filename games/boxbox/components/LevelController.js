@@ -8,15 +8,15 @@ class LevelController extends Component{
         let enemy = GameObject.find("Enemy")
         let podiums = GameObject.findGameObjectsWithTag("Podium")
         
+        if(Globals.gameEnded == false)
         if(!enemy && Globals.level%2 == 0){
             Globals.level += 1
             SceneManager.loadScene(Globals.levelList[Globals.level])
         }
         else if(LevelController.podiumOverlaps == true && Globals.level%2 == 1){
             Globals.level += 1
+            LevelController.podiumOverlaps = false
             SceneManager.loadScene(Globals.levelList[Globals.level])
         }
     }
-
-    
 }
