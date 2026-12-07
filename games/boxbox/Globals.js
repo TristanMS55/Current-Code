@@ -5,7 +5,7 @@ class Globals{
     static playerHealth = 0
     static level = 0
 
-    static levelList = [Level01, ChoiceLevel, Level02, ChoiceLevel]
+    static levelList = [Level01, ChoiceLevel, Level02]
 
     static enemyList = ["Triangle", "Rectangle"]
 
