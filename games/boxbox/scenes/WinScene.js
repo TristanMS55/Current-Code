@@ -8,8 +8,8 @@ class WinScene extends Scene{
             font: "50px Times"
         })
 
-        winText.transform.anchorMin = new Vector2(.8, .8)
-        winText.transform.anchorMax = new Vector2(.8, .8)
+        winText.transform.anchorMin = new Vector2(.5, .4)
+        winText.transform.anchorMax = new Vector2(.5, .4)
 
         winText.transform.offsetLowerRight = new Vector2(1, 1)
         winText.transform.useLetterBoxing = true
@@ -22,8 +22,8 @@ class WinScene extends Scene{
             font: "50px Times"
         })
 
-        comingSoonText.transform.anchorMin = new Vector2(.5, .5)
-        comingSoonText.transform.anchorMax = new Vector2(.5, .5)
+        comingSoonText.transform.anchorMin = new Vector2(.5, .6)
+        comingSoonText.transform.anchorMax = new Vector2(.5, .6)
 
         comingSoonText.transform.offsetLowerRight = new Vector2(1, 1)
         comingSoonText.transform.useLetterBoxing = true
