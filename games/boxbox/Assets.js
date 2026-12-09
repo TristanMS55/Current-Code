@@ -6,10 +6,10 @@ class Assets{
     ]
 
     static square = [
-        new Vector2(-20, -20),
-        new Vector2(20, -20),
-        new Vector2(20, 20),
-        new Vector2(-20, 20)
+        new Vector2(-25, -25),
+        new Vector2(25, -25),
+        new Vector2(25, 25),
+        new Vector2(-25, 25)
     ]
 
     static rectangle = [
@@ -32,5 +32,16 @@ class Assets{
        new Vector2(-19,10),
        new Vector2(0,-10),
        new Vector2(-9,-10)
+    ]
+
+    static battery = [
+        new Vector2(-20, -30),
+        new Vector2(-10, -30),
+        new Vector2(-10, -40),
+        new Vector2(10, -40),
+        new Vector2(10, -30),
+        new Vector2(20, -30),
+        new Vector2(20, 30),
+        new Vector2(-20, 30)
     ]
 }

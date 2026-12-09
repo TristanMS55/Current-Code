@@ -15,7 +15,7 @@ class DeathSceneController extends Component{
         Power.burnDamage = 0
         Power.burnTime = 0
         Power.speed = 1
-        Power.triPunch = 0
+        Power.triPunch = false
     }
     update(){
         if(Time.time >= this.startingTime+5){

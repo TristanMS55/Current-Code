@@ -4,5 +4,5 @@ class Power{
     static burnDamage = 0
     static burnTime = 0
     static speed = 1
-    static triPunch = 0
+    static triPunch = false
 }
