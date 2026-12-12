@@ -2,6 +2,12 @@ class DamageChoiceObject extends GameObject{
     constructor(){
         super("DamageChoice", ["Choice"], "choice")
         let damageChoice = this.addComponent(new Polygon(), {fillStyle:"black", points: Assets.square})
-        damageChoice.scale = new Vector2(.5, .25)
+        let damageChoiceController = this.addComponent(new DamageChoiceController())
+    }
+}
+
+class DamageChoiceController{
+    start(){
+        
     }
 }
