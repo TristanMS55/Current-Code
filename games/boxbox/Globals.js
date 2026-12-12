@@ -14,4 +14,6 @@ class Globals{
     static healthStat = 0
 
     static gameEnded = false
+
+    static enemyIndex = 0
 }

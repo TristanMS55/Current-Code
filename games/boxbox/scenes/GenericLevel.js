@@ -18,5 +18,7 @@ class GenericLevel extends Scene{
         fistGameObject.transform.rotation = (3*Math.PI/2)
 
         this.instantiate(new PlayerHealthbar(), new Vector2(window.innerWidth/2, 40))
+
+        EnemyGameObject.firstMove = true
     }
 }
